@@ -1,0 +1,12 @@
+# Python virtual environments
+.venv/
+
+# Python bytecode and packaging artifacts
+__pycache__/
+*.egg-info/
+
+# Test and coverage artifacts
+.pytest_cache/
+
+# Live audit outputs
+test-results/
