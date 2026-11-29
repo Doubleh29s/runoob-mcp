@@ -2,6 +2,7 @@
 name = "runoob-mcp"
 version = "0.1.0"
 description = "Read-only MCP server for runoob.com tutorials"
+license = "MIT"
 requires-python = ">=3.11"
 dependencies = [
     "mcp>=1.2,<2",
